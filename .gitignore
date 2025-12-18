@@ -1,0 +1,9 @@
+*
+
+!.gitignore
+
+!.gitattributes
+
+!Assets/Tiny Walnut Games/TinyTiledTerrain/
+
+!Assets/Tiny Walnut Games/TinyTiledTerrain/**
